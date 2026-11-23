@@ -742,3 +742,13 @@ html, body { overflow-x: clip; }
 .form-success.show .fs-icon path { animation: drawstroke .4s .6s ease forwards; }
 @keyframes drawstroke { to { stroke-dashoffset: 0; } }
 @media (prefers-reduced-motion: reduce) { .fs-icon circle, .fs-icon path { stroke-dashoffset: 0; } }
+
+/* Cookie preferences banner (assets/js/consent.js) */
+.cookie-notice { position: fixed; left: 0; right: 0; bottom: 0; z-index: 70; background: var(--paper, #fff); color: var(--ink); border-top: 1px solid var(--rule); box-shadow: 0 -4px 18px rgba(0, 0, 0, .12); padding: .9rem 0; }
+.cookie-notice[hidden] { display: none; }
+.cookie-notice .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1.5rem; }
+.cookie-notice p { margin: 0; max-width: 62ch; font-size: .95rem; }
+.cookie-notice p strong { display: block; }
+.cookie-actions { display: flex; gap: .5rem; }
+.cookie-settings { background: none; border: 0; padding: 0; font: inherit; color: inherit; text-decoration: underline; text-decoration-color: var(--accent); cursor: pointer; }
+@media print { .cookie-notice { display: none !important; } }
