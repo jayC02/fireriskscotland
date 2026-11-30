@@ -223,8 +223,8 @@ module.exports = async function handler(req, res) {
 <p style="margin:0 0 20px;color:#44535f;font-size:15px;line-height:1.6">If anything is urgent, call us on <a href="tel:+441412551360" style="color:#c4161c;font-weight:bold">${PHONE}</a>, or reply to this email.</p>
 <p style="margin:0 0 8px;color:#182632;font-size:14px;font-weight:bold">What you sent us</p>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;font-size:14px;margin-bottom:20px">${rows(fields.filter(([k]) => k !== 'Email'))}</table>
-<p style="margin:0;color:#44535f;font-size:15px;line-height:1.6">Fire Risk Scotland<br>Raj Chall BSc, IFE-registered fire risk assessor</p>`),
-      text: `Thanks, ${first}. We have received your fire risk assessment request for the ${d.premises_type.toLowerCase()} at ${d.postcode}. We will be in touch shortly with a quote and available dates.\n\nIf anything is urgent, call ${PHONE} or reply to this email.\n\nWhat you sent us:\n${textRows(fields.filter(([k]) => k !== 'Email'))}\n\nFire Risk Scotland\nRaj Chall BSc, IFE-registered fire risk assessor\n${SITE}`
+<p style="margin:0;color:#44535f;font-size:15px;line-height:1.6">Fire Risk Scotland<br>Raj Chall BSc, IFSM-registered fire risk assessor</p>`),
+      text: `Thanks, ${first}. We have received your fire risk assessment request for the ${d.premises_type.toLowerCase()} at ${d.postcode}. We will be in touch shortly with a quote and available dates.\n\nIf anything is urgent, call ${PHONE} or reply to this email.\n\nWhat you sent us:\n${textRows(fields.filter(([k]) => k !== 'Email'))}\n\nFire Risk Scotland\nRaj Chall BSc, IFSM-registered fire risk assessor\n${SITE}`
     });
   } catch (err) {
     confirmationSent = false;

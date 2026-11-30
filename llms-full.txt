@@ -1,11 +1,11 @@
 # Fire Risk Scotland
 
-> Fire Risk Scotland (fireriskscotland.com) is a specialist fire risk assessment company covering all of Scotland from Glasgow. Assessments are carried out in person by Raj Chall BSc, lead fire risk assessor, listed on the Institution of Fire Engineers (IFE) fire risk assessor register with 15 years in fire safety. Reports are written to the Fire (Scotland) Act 2005 and the Fire Safety (Scotland) Regulations 2006. Prices from £225 + VAT; written report within 48 hours of the site visit. Fire Risk Scotland is a sister company of Scottish Energy Services (https://www.scottishenergyservices.co.uk/).
+> Fire Risk Scotland (fireriskscotland.com) is a specialist fire risk assessment company covering all of Scotland from Glasgow. Assessments are carried out in person by Raj Chall BSc, lead fire risk assessor, registered with the Institute of Fire Safety Managers (IFSM), with 15 years in fire safety. Reports are written to the Fire (Scotland) Act 2005 and the Fire Safety (Scotland) Regulations 2006. Prices from £225 + VAT; written report within 48 hours of the site visit. Fire Risk Scotland is a sister company of Scottish Energy Services (https://www.scottishenergyservices.co.uk/).
 
 Key facts:
 - Business: Fire Risk Scotland, 272 Bath Street, Glasgow G2 4JR, Scotland
 - Phone: 0141 255 1360 (+44 141 255 1360). Email: info@fireriskscotland.com
-- Lead assessor: Raj Chall BSc, Institution of Fire Engineers fire risk assessor register, 15 years in the fire safety industry
+- Lead assessor: Raj Chall BSc, registered with the Institute of Fire Safety Managers (IFSM), 15 years in the fire safety industry
 - Area served: all of Scotland, including Glasgow, Edinburgh, Aberdeen, Dundee, Inverness, Stirling, Perth, the Highlands and islands
 - Premises assessed: HMOs, short-term lets and holiday lets, offices, shops, industrial units, warehouses, pubs and restaurants, hotels, guest houses, hostels, student accommodation, care homes, churches and halls, and common areas of tenements and blocks of flats
 - Price: from £225 + VAT for smaller premises (starting price); larger and complex premises quoted individually
@@ -14,7 +14,7 @@ Key facts:
 - Sister company: Scottish Energy Services (EPCs, SAP and SBEM calculations, Section 63, TM59, legionella risk assessments)
 
 ## Services
-- [Fire Risk Assessment Scotland: What's Included & How It Works](https://fireriskscotland.com/fire-risk-assessment/): What a fire risk assessment in Scotland covers, how the site visit works, what is in the report, and how risk is rated. Written to the Fire (Scotland) Act 2005 by an IFE-registered assessor. From £225 + VAT.
+- [Fire Risk Assessment Scotland: What's Included & How It Works](https://fireriskscotland.com/fire-risk-assessment/): What a fire risk assessment in Scotland covers, how the site visit works, what is in the report, and how risk is rated. Written to the Fire (Scotland) Act 2005 by an IFSM-registered assessor. From £225 + VAT.
 - [HMO Fire Risk Assessment Scotland](https://fireriskscotland.com/hmo-fire-risk-assessment/): HMO fire risk assessments in Scotland for licence applications and renewals. What the Fire (Scotland) Act 2005 and HMO licensing require, what councils look for, common findings, and prices from £225 + VAT.
 - [Short-Term Let Fire Risk Assessment Scotland](https://fireriskscotland.com/short-term-let-fire-risk-assessment/): Fire risk assessments for short-term let licences in Scotland: holiday lets, B&Bs, guest houses and serviced apartments. What the mandatory fire safety conditions mean for hosts. From £225 + VAT.
 - [Commercial & Workplace Fire Risk Assessment Scotland](https://fireriskscotland.com/commercial-fire-risk-assessment/): Fire risk assessments for offices, shops, factories, warehouses, pubs, restaurants and other workplaces in Scotland. Employer duties under the Fire (Scotland) Act 2005, the SFRS automatic alarm policy, and prices from £225 + VAT.
@@ -29,11 +29,11 @@ Key facts:
 
 ## Areas
 - [Fire Risk Assessments Across Scotland: Areas We Cover](https://fireriskscotland.com/areas-we-cover/): Fire risk assessments across all of Scotland from our Glasgow office: Glasgow, Edinburgh, Aberdeen, Dundee, Inverness, Stirling, Perth, Ayrshire, Lanarkshire, Fife, the Lothians, the Borders, Dumfries and Galloway, the Highlands and islands.
-- [Fire Risk Assessment Glasgow](https://fireriskscotland.com/fire-risk-assessment-glasgow/): Fire risk assessments in Glasgow from our Bath Street office: HMOs, tenement common closes, short-term lets, offices, shops and hospitality. IFE-registered assessor, from £225 + VAT, report in 48 hours.
-- [Fire Risk Assessment Edinburgh](https://fireriskscotland.com/fire-risk-assessment-edinburgh/): Fire risk assessments in Edinburgh for short-term lets, HMOs, guest houses, offices and listed buildings. IFE-registered assessor, from £225 + VAT, report within 48 hours.
+- [Fire Risk Assessment Glasgow](https://fireriskscotland.com/fire-risk-assessment-glasgow/): Fire risk assessments in Glasgow from our Bath Street office: HMOs, tenement common closes, short-term lets, offices, shops and hospitality. IFSM-registered assessor, from £225 + VAT, report in 48 hours.
+- [Fire Risk Assessment Edinburgh](https://fireriskscotland.com/fire-risk-assessment-edinburgh/): Fire risk assessments in Edinburgh for short-term lets, HMOs, guest houses, offices and listed buildings. IFSM-registered assessor, from £225 + VAT, report within 48 hours.
 
 ## Company
-- [About Fire Risk Scotland & Lead Assessor Raj Chall BSc](https://fireriskscotland.com/about/): Fire Risk Scotland is a specialist fire risk assessment company and sister company of Scottish Energy Services in Glasgow. Lead assessor Raj Chall BSc is IFE-registered with 15 years in fire safety.
+- [About Fire Risk Scotland & Lead Assessor Raj Chall BSc](https://fireriskscotland.com/about/): Fire Risk Scotland is a specialist fire risk assessment company and sister company of Scottish Energy Services in Glasgow. Lead assessor Raj Chall BSc is IFSM-registered with 15 years in fire safety.
 - [Get a Quote for a Fire Risk Assessment](https://fireriskscotland.com/contact/): Request a quote for a fire risk assessment anywhere in Scotland. Call 0141 255 1360, email info@fireriskscotland.com, or send your details online. From £225 + VAT.
 
 
@@ -41,10 +41,10 @@ Key facts:
 
 ---
 
-# Fire Risk Assessments Scotland | IFE-Registered Assessor | From £225 + VAT
+# Fire Risk Assessments Scotland | IFSM-Registered Assessor | From £225 + VAT
 URL: https://fireriskscotland.com/
 
-IFE-registered assessor, covering all of Scotland
+IFSM-registered assessor, covering all of Scotland
 
 ## Fire risk assessments across Scotland
 
@@ -53,7 +53,7 @@ For landlords, businesses and property managers. Every assessment is carried out
  Get a quote
  Call 0141 255 1360
 
-Raj Chall BSc, lead assessor. IFE-registered fire risk assessor with 15 years in fire safety. He carries out every visit and writes every report.
+Raj Chall BSc, lead assessor. IFSM-registered fire risk assessor with 15 years in fire safety. He carries out every visit and writes every report.
 
 Select a point on the building to see what we check there.
  
@@ -295,7 +295,7 @@ Fire risk assessment
 Example: five-bedroom licensed HMO, Glasgow. Assessed under the Fire (Scotland) Act 2005.
  Overall riskTolerable
  
- Raj Chall BSc, IFE-registered fire risk assessor
+ Raj Chall BSc, IFSM-registered fire risk assessor
 
 ### What you get
 
@@ -315,12 +315,12 @@ A report written for your building and the people in it. The Scottish Government
 
 ### Your assessor: Raj Chall BSc
 
-Raj has worked in fire safety for 15 years and is listed on the Institution of Fire Engineers (IFE) fire risk assessor register, one of the professional registers the Scottish Fire and Rescue Service points duty holders to when choosing an assessor.
+Raj has worked in fire safety for 15 years and is registered with the Institute of Fire Safety Managers (IFSM), a professional body that maintains a register of fire risk assessors.
  
 He carries out every site visit and writes every report, so the person who walked your building is the person who answers your questions about it. No subcontractors, and no reports written at a desk by someone who never saw the premises.
  
 - BSc
-- IFE fire risk assessor register
+- IFSM registered
 - 15 years in fire safety
 - Glasgow based, Scotland wide
  
@@ -372,7 +372,7 @@ How often should a fire risk assessment be reviewed?
 The Fire Safety (Scotland) Regulations 2006 require it to be reviewed regularly so it stays up to date, and whenever there is reason to think it is no longer valid or there has been a significant change. Many duty holders review annually, and higher-risk premises often review more often. Your report gives a recommended review date.
  
 Who is responsible for fire safety if I hire an assessor?
-You are. The duty holder remains legally responsible even when someone else carries out the assessment. That is why the Scottish Fire and Rescue Service recommends checking that your assessor is on a professional register or certified by a UKAS-accredited body. Raj Chall is listed on the Institution of Fire Engineers register.
+You are. The duty holder remains legally responsible even when someone else carries out the assessment. That is why the Scottish Fire and Rescue Service recommends checking that your assessor is on a professional register or certified by a UKAS-accredited body. Raj Chall is registered with the Institute of Fire Safety Managers (IFSM).
  
 Do you cover the whole of Scotland?
 Yes. We are based in Glasgow and carry out assessments across Scotland, including Edinburgh, Aberdeen, Dundee, Inverness, Stirling, Perth and the Highlands and islands. Remote and island locations are quoted individually.
@@ -402,7 +402,7 @@ URL: https://fireriskscotland.com/fire-risk-assessment/
 
 A fire risk assessment is a structured inspection of your premises that identifies what could cause a fire, who would be at risk, and whether the fire safety measures in place are enough. Ours are carried out in person by Raj Chall BSc and written to Scottish law.
 
-By Raj Chall BSc, IFE-registered fire risk assessor. Updated 12 November 2026. 
+By Raj Chall BSc, IFSM-registered fire risk assessor. Updated 12 November 2026. 
 
 In short: a fire risk assessment looks at your premises, what goes on there and who uses it, then decides whether the existing fire safety measures are adequate and what needs to change. In Scotland it is required by Part 3 of the Fire (Scotland) Act 2005 for most non-domestic premises, licensed HMOs and short-term lets. Our assessments cost from £225 + VAT and the report is issued within 48 hours of the visit.
 
@@ -640,11 +640,11 @@ An enforcement officer will usually ask to see your fire risk assessment and the
 
 - BS 9792:2025 Fire risk assessment. Housing, BSI
 
-Written and reviewed by Raj Chall BSc, lead fire risk assessor at Fire Risk Scotland, listed on the Institution of Fire Engineers fire risk assessor register. Last reviewed 12 November 2026. This page is general guidance, not legal advice.
+Written and reviewed by Raj Chall BSc, lead fire risk assessor at Fire Risk Scotland, registered with the Institute of Fire Safety Managers (IFSM). Last reviewed 12 November 2026. This page is general guidance, not legal advice.
 
 ### From £225 + VAT
 
-Assessed in person by Raj Chall BSc, IFE-registered. Report within 48 hours of the visit.
+Assessed in person by Raj Chall BSc, IFSM-registered. Report within 48 hours of the visit.
  Get a quote
  or call 0141 255 1360
 
@@ -679,7 +679,7 @@ URL: https://fireriskscotland.com/hmo-fire-risk-assessment/
 
 For landlords, letting agents and licence holders applying for or renewing an HMO licence. Assessed in person to BS 9792:2025, with a report your council can rely on.
 
-By Raj Chall BSc, IFE-registered fire risk assessor. Updated 12 November 2026. 
+By Raj Chall BSc, IFSM-registered fire risk assessor. Updated 12 November 2026. 
 
 In short: a licensed HMO is a "relevant premises" under Part 3 of the Fire (Scotland) Act 2005, so the licence holder must carry out a fire risk assessment, act on it and keep it under review. Because a licence is required, the significant findings must be recorded in writing. Councils consider fire safety when deciding licence applications, and many ask for the assessment or a declaration that a competent person carried it out.
 
@@ -805,11 +805,11 @@ BS 9792:2025, the British Standard code of practice for fire risk assessment in 
 
 - BS 9792:2025 Fire risk assessment. Housing, BSI
 
-Written and reviewed by Raj Chall BSc, lead fire risk assessor at Fire Risk Scotland, listed on the Institution of Fire Engineers fire risk assessor register. Last reviewed 12 November 2026. This page is general guidance, not legal advice.
+Written and reviewed by Raj Chall BSc, lead fire risk assessor at Fire Risk Scotland, registered with the Institute of Fire Safety Managers (IFSM). Last reviewed 12 November 2026. This page is general guidance, not legal advice.
 
 ### From £225 + VAT
 
-Assessed in person by Raj Chall BSc, IFE-registered. Report within 48 hours of the visit.
+Assessed in person by Raj Chall BSc, IFSM-registered. Report within 48 hours of the visit.
  Get a quote
  or call 0141 255 1360
 
@@ -841,7 +841,7 @@ URL: https://fireriskscotland.com/short-term-let-fire-risk-assessment/
 
 For holiday let owners, B&B and guest house operators, serviced apartment providers and anyone letting rooms in their own home. Everything you need for the fire safety part of your short-term let licence.
 
-By Raj Chall BSc, IFE-registered fire risk assessor. Updated 12 November 2026. 
+By Raj Chall BSc, IFSM-registered fire risk assessor. Updated 12 November 2026. 
 
 In short: every short-term let in Scotland needs a licence, and fire safety is one of the mandatory conditions attached to every licence. Under fire safety law, the person in charge of the accommodation must carry out a fire risk assessment to identify the risks and the measures needed, put those measures in place and keep the assessment under review.
 
@@ -959,11 +959,11 @@ Regularly, and whenever something significant changes, such as adding a bedroom,
 
 - Short-term let control area, City of Edinburgh Council
 
-Written and reviewed by Raj Chall BSc, lead fire risk assessor at Fire Risk Scotland, listed on the Institution of Fire Engineers fire risk assessor register. Last reviewed 12 November 2026. This page is general guidance, not legal advice.
+Written and reviewed by Raj Chall BSc, lead fire risk assessor at Fire Risk Scotland, registered with the Institute of Fire Safety Managers (IFSM). Last reviewed 12 November 2026. This page is general guidance, not legal advice.
 
 ### From £225 + VAT
 
-Assessed in person by Raj Chall BSc, IFE-registered. Report within 48 hours of the visit.
+Assessed in person by Raj Chall BSc, IFSM-registered. Report within 48 hours of the visit.
  Get a quote
  or call 0141 255 1360
 
@@ -994,7 +994,7 @@ URL: https://fireriskscotland.com/commercial-fire-risk-assessment/
 
 For employers, business owners, facilities managers and landlords of commercial property: offices, shops, industrial units, warehouses, pubs, restaurants, gyms, churches and community buildings.
 
-By Raj Chall BSc, IFE-registered fire risk assessor. Updated 12 November 2026. 
+By Raj Chall BSc, IFSM-registered fire risk assessor. Updated 12 November 2026. 
 
 In short: section 53 of the Fire (Scotland) Act 2005 requires every employer to assess the fire risk to their employees, and section 54 extends similar duties to anyone with control of the premises, covering everyone else who uses them. If you employ five or more people or hold a licence, the significant findings must be recorded. Since July 2023, the Scottish Fire and Rescue Service will not attend automatic fire alarm calls at most workplaces unless a fire is confirmed, so your procedures need to cover what happens when the alarm sounds.
 
@@ -1135,11 +1135,11 @@ Usually both. As employer and occupier you are responsible for your own area and
 
 - Practical fire safety guidance for existing non-residential premises, Scottish Government
 
-Written and reviewed by Raj Chall BSc, lead fire risk assessor at Fire Risk Scotland, listed on the Institution of Fire Engineers fire risk assessor register. Last reviewed 12 November 2026. This page is general guidance, not legal advice.
+Written and reviewed by Raj Chall BSc, lead fire risk assessor at Fire Risk Scotland, registered with the Institute of Fire Safety Managers (IFSM). Last reviewed 12 November 2026. This page is general guidance, not legal advice.
 
 ### From £225 + VAT
 
-Assessed in person by Raj Chall BSc, IFE-registered. Report within 48 hours of the visit.
+Assessed in person by Raj Chall BSc, IFSM-registered. Report within 48 hours of the visit.
  Get a quote
  or call 0141 255 1360
 
@@ -1170,7 +1170,7 @@ URL: https://fireriskscotland.com/hotel-and-care-home-fire-risk-assessment/
 
 For premises where people sleep: hotels, guest houses, B&Bs, hostels, bunkhouses, student accommodation, staff accommodation and care homes. Assessed with the extra care that sleeping risk demands.
 
-By Raj Chall BSc, IFE-registered fire risk assessor. Updated 12 November 2026. 
+By Raj Chall BSc, IFSM-registered fire risk assessor. Updated 12 November 2026. 
 
 In short: premises with sleeping accommodation are relevant premises under Part 3 of the Fire (Scotland) Act 2005, and they carry a higher risk because people are slower to notice and react to a fire when asleep. The Scottish Government publishes specific guidance for existing premises with sleeping accommodation and for care homes, and our assessments follow it.
 
@@ -1274,11 +1274,11 @@ An assessment focused on an individual: their ability to notice and respond to a
 
 - Fire Safety (Scotland) Regulations 2006, legislation.gov.uk
 
-Written and reviewed by Raj Chall BSc, lead fire risk assessor at Fire Risk Scotland, listed on the Institution of Fire Engineers fire risk assessor register. Last reviewed 12 November 2026. This page is general guidance, not legal advice.
+Written and reviewed by Raj Chall BSc, lead fire risk assessor at Fire Risk Scotland, registered with the Institute of Fire Safety Managers (IFSM). Last reviewed 12 November 2026. This page is general guidance, not legal advice.
 
 ### From £225 + VAT
 
-Assessed in person by Raj Chall BSc, IFE-registered. Report within 48 hours of the visit.
+Assessed in person by Raj Chall BSc, IFSM-registered. Report within 48 hours of the visit.
  Get a quote
  or call 0141 255 1360
 
@@ -1309,7 +1309,7 @@ URL: https://fireriskscotland.com/blocks-of-flats-fire-risk-assessment/
 
 For property factors, housing associations, councils, residents' associations and landlords responsible for the shared parts of tenements, purpose-built blocks and high-rise buildings.
 
-By Raj Chall BSc, IFE-registered fire risk assessor. Updated 12 November 2026. 
+By Raj Chall BSc, IFSM-registered fire risk assessor. Updated 12 November 2026. 
 
 In short: individual flats are domestic premises, which Part 3 of the Fire (Scotland) Act 2005 does not generally cover. But the common parts of a block are where fire and smoke spread and where everyone escapes, and the Scottish Government's guidance for high-rise domestic buildings says there should be a specific fire safety risk assessment of the premises. Mixed-use buildings and blocks containing licensed HMOs also bring parts of the building within Part 3. We assess common areas to BS 9792:2025.
 
@@ -1403,11 +1403,11 @@ Common area assessments are quoted individually based on the number of floors, s
 
 - BS 9792:2025 Fire risk assessment. Housing, BSI
 
-Written and reviewed by Raj Chall BSc, lead fire risk assessor at Fire Risk Scotland, listed on the Institution of Fire Engineers fire risk assessor register. Last reviewed 12 November 2026. This page is general guidance, not legal advice.
+Written and reviewed by Raj Chall BSc, lead fire risk assessor at Fire Risk Scotland, registered with the Institute of Fire Safety Managers (IFSM). Last reviewed 12 November 2026. This page is general guidance, not legal advice.
 
 ### From £225 + VAT
 
-Assessed in person by Raj Chall BSc, IFE-registered. Report within 48 hours of the visit.
+Assessed in person by Raj Chall BSc, IFSM-registered. Report within 48 hours of the visit.
  Get a quote
  or call 0141 255 1360
 
@@ -1438,7 +1438,7 @@ URL: https://fireriskscotland.com/fire-safety-law-scotland/
 
 Scotland has its own fire safety legislation, separate from England and Wales. This guide explains who has duties, which premises are covered, what must be written down, how the law is enforced, and what is changing.
 
-By Raj Chall BSc, IFE-registered fire risk assessor. Updated 12 November 2026. 
+By Raj Chall BSc, IFSM-registered fire risk assessor. Updated 12 November 2026. 
 
 In short: fire safety in most non-domestic premises in Scotland is governed by Part 3 of the Fire (Scotland) Act 2005 and the Fire Safety (Scotland) Regulations 2006, which came into force on 1 October 2006. Employers and anyone with control of "relevant premises" must assess the risk from fire, take the fire safety measures needed, and keep the assessment under review. The Scottish Fire and Rescue Service enforces the law and can serve enforcement and prohibition notices. The most serious offences carry a fine of up to £20,000 on summary conviction, or an unlimited fine and up to two years' imprisonment on indictment.
 
@@ -1673,11 +1673,11 @@ Not by law at present, although the Scottish Government has committed to legisla
 
 - Response to the Grenfell Tower Inquiry Phase 2 report, Scottish Government
 
-Written and reviewed by Raj Chall BSc, lead fire risk assessor at Fire Risk Scotland, listed on the Institution of Fire Engineers fire risk assessor register. Last reviewed 12 November 2026. This page is general guidance, not legal advice.
+Written and reviewed by Raj Chall BSc, lead fire risk assessor at Fire Risk Scotland, registered with the Institute of Fire Safety Managers (IFSM). Last reviewed 12 November 2026. This page is general guidance, not legal advice.
 
 ### From £225 + VAT
 
-Assessed in person by Raj Chall BSc, IFE-registered. Report within 48 hours of the visit.
+Assessed in person by Raj Chall BSc, IFSM-registered. Report within 48 hours of the visit.
  Get a quote
  or call 0141 255 1360
 
@@ -1714,7 +1714,7 @@ URL: https://fireriskscotland.com/choosing-a-fire-risk-assessor/
 
 There is currently no legal requirement in Scotland for fire risk assessors to hold qualifications, so anyone can offer the service. Here is how to check who you are hiring.
 
-By Raj Chall BSc, IFE-registered fire risk assessor. Updated 12 November 2026. 
+By Raj Chall BSc, IFSM-registered fire risk assessor. Updated 12 November 2026. 
 
 In short: the Scottish Fire and Rescue Service advises duty holders to be satisfied that their fire risk assessor is competent, and suggests choosing an assessor from a list maintained by a professional body, or a company certificated by a UKAS-accredited certification body. You remain legally responsible for the assessment whoever carries it out. The Scottish Government has committed to legislate to strengthen assessor competency.
 
@@ -1736,7 +1736,7 @@ IFC Certification (IFCC 0099) | UKAS-accredited certification scheme for fire ri
 
 Warrington Certification (FRACS) | UKAS-accredited certification scheme for fire risk assessment companies | 
 
-Our lead assessor, Raj Chall BSc, is listed on the Institution of Fire Engineers fire risk assessor register and has 15 years of experience in the fire safety industry.
+Our lead assessor, Raj Chall BSc, is registered with the Institute of Fire Safety Managers (IFSM) and has 15 years of experience in the fire safety industry.
 
 ### The new competence standard
 
@@ -1801,7 +1801,7 @@ Am I still responsible if my assessor gets it wrong?
 Yes. The duty holder remains legally responsible and accountable for fire safety, even when external help is used. That is why choosing a competent assessor matters.
 
 Is there such a thing as a licensed fire risk assessor in Scotland?
-There is no statutory licensing scheme for fire risk assessors in Scotland. Competence is demonstrated through professional registers, such as the Institution of Fire Engineers register, and UKAS-accredited certification schemes.
+There is no statutory licensing scheme for fire risk assessors in Scotland. Competence is demonstrated through professional registers, such as those maintained by the Institute of Fire Safety Managers (IFSM) and the Institution of Fire Engineers (IFE), and UKAS-accredited certification schemes.
 
 ### Sources
 
@@ -1815,11 +1815,11 @@ There is no statutory licensing scheme for fire risk assessors in Scotland. Comp
 
 - Institution of Fire Engineers
 
-Written and reviewed by Raj Chall BSc, lead fire risk assessor at Fire Risk Scotland, listed on the Institution of Fire Engineers fire risk assessor register. Last reviewed 12 November 2026. This page is general guidance, not legal advice.
+Written and reviewed by Raj Chall BSc, lead fire risk assessor at Fire Risk Scotland, registered with the Institute of Fire Safety Managers (IFSM). Last reviewed 12 November 2026. This page is general guidance, not legal advice.
 
 ### From £225 + VAT
 
-Assessed in person by Raj Chall BSc, IFE-registered. Report within 48 hours of the visit.
+Assessed in person by Raj Chall BSc, IFSM-registered. Report within 48 hours of the visit.
  Get a quote
  or call 0141 255 1360
 
@@ -1850,7 +1850,7 @@ URL: https://fireriskscotland.com/fire-risk-assessment-cost/
 
 Prices start from £225 + VAT for smaller premises. Here is what affects the price, what is included, and how to get an accurate quote.
 
-By Raj Chall BSc, IFE-registered fire risk assessor. Updated 12 November 2026. 
+By Raj Chall BSc, IFSM-registered fire risk assessor. Updated 12 November 2026. 
 
 In short: a fire risk assessment from Fire Risk Scotland costs from £225 + VAT for smaller premises such as a small office, shop, HMO flat or holiday let. Larger and more complex premises are quoted individually. Every quote covers the site visit, the written report and the action plan.
 
@@ -1916,7 +1916,7 @@ Every assessment includes:
 
 #### Site visit
 
-A full in-person inspection by Raj Chall BSc, IFE-registered fire risk assessor.
+A full in-person inspection by Raj Chall BSc, IFSM-registered fire risk assessor.
  
 - 
 
@@ -1989,11 +1989,11 @@ Landlords, letting agents, factors and businesses with several premises can ask 
 
 - SFRS advice on fire safety: choosing a competent fire risk assessor, Scottish Fire and Rescue Service
 
-Written and reviewed by Raj Chall BSc, lead fire risk assessor at Fire Risk Scotland, listed on the Institution of Fire Engineers fire risk assessor register. Last reviewed 12 November 2026. This page is general guidance, not legal advice.
+Written and reviewed by Raj Chall BSc, lead fire risk assessor at Fire Risk Scotland, registered with the Institute of Fire Safety Managers (IFSM). Last reviewed 12 November 2026. This page is general guidance, not legal advice.
 
 ### From £225 + VAT
 
-Assessed in person by Raj Chall BSc, IFE-registered. Report within 48 hours of the visit.
+Assessed in person by Raj Chall BSc, IFSM-registered. Report within 48 hours of the visit.
  Get a quote
  or call 0141 255 1360
 
@@ -2024,7 +2024,7 @@ URL: https://fireriskscotland.com/faq/
 
 Straight answers to the questions duty holders, landlords and businesses ask most often about fire risk assessments in Scotland.
 
-By Raj Chall BSc, IFE-registered fire risk assessor. Updated 12 November 2026. 
+By Raj Chall BSc, IFSM-registered fire risk assessor. Updated 12 November 2026. 
 
 ### The law in Scotland
 
@@ -2109,7 +2109,7 @@ Which areas do you cover?
 All of Scotland, from our Glasgow office, including Edinburgh, Aberdeen, Dundee, Inverness, Stirling, Perth, the Highlands and the islands.
 
 Who will carry out my assessment?
-Raj Chall BSc, our lead fire risk assessor, who is listed on the Institution of Fire Engineers fire risk assessor register and has 15 years of experience in fire safety.
+Raj Chall BSc, our lead fire risk assessor, who is registered with the Institute of Fire Safety Managers (IFSM) and has 15 years of experience in fire safety.
 
 How do I book?
 Call 0141 255 1360, email info@fireriskscotland.com, or use the quote form. Tell us the address, the type of premises and its approximate size, and we will send you a quote and a visit date.
@@ -2117,11 +2117,11 @@ Call 0141 255 1360, email info@fireriskscotland.com, or use the quote form. Tell
 Is Fire Risk Scotland connected to Scottish Energy Services?
 Yes. Fire Risk Scotland is a sister company of Scottish Energy Services, the Glasgow energy and building compliance consultancy, which provides EPCs, SAP and SBEM calculations and legionella risk assessments.
 
-Written and reviewed by Raj Chall BSc, lead fire risk assessor at Fire Risk Scotland, listed on the Institution of Fire Engineers fire risk assessor register. Last reviewed 12 November 2026. This page is general guidance, not legal advice.
+Written and reviewed by Raj Chall BSc, lead fire risk assessor at Fire Risk Scotland, registered with the Institute of Fire Safety Managers (IFSM). Last reviewed 12 November 2026. This page is general guidance, not legal advice.
 
 ### From £225 + VAT
 
-Assessed in person by Raj Chall BSc, IFE-registered. Report within 48 hours of the visit.
+Assessed in person by Raj Chall BSc, IFSM-registered. Report within 48 hours of the visit.
  Get a quote
  or call 0141 255 1360
 
@@ -2205,7 +2205,7 @@ Fire Risk Scotland specialises in Scottish premises and Scottish fire law. Our s
 
 ### From £225 + VAT
 
-Assessed in person by Raj Chall BSc, IFE-registered. Report within 48 hours of the visit.
+Assessed in person by Raj Chall BSc, IFSM-registered. Report within 48 hours of the visit.
  Get a quote
  or call 0141 255 1360
 
@@ -2241,7 +2241,7 @@ URL: https://fireriskscotland.com/fire-risk-assessment-glasgow/
 
 Our office is at 272 Bath Street, in Glasgow city centre. We assess HMOs, tenement closes, short-term lets, offices, shops, bars and restaurants across the city and surrounding council areas.
 
-By Raj Chall BSc, IFE-registered fire risk assessor. Updated 12 November 2026. 
+By Raj Chall BSc, IFSM-registered fire risk assessor. Updated 12 November 2026. 
 
 In short: Fire Risk Scotland is based in Glasgow city centre at 272 Bath Street, G2 4JR. We carry out fire risk assessments across Glasgow and the surrounding council areas, with prices from £225 + VAT and your report within 48 hours of the visit. Call 0141 255 1360.
 
@@ -2326,11 +2326,11 @@ Yes. We recommend booking well ahead of the renewal date so there is time to com
 Do you assess tenement closes for factors in Glasgow?
 Yes. We carry out common area fire risk assessments of tenement closes, stairs, back courts and bin stores for factors, owners and housing associations, following BS 9792:2025.
 
-Written and reviewed by Raj Chall BSc, lead fire risk assessor at Fire Risk Scotland, listed on the Institution of Fire Engineers fire risk assessor register. Last reviewed 12 November 2026. This page is general guidance, not legal advice.
+Written and reviewed by Raj Chall BSc, lead fire risk assessor at Fire Risk Scotland, registered with the Institute of Fire Safety Managers (IFSM). Last reviewed 12 November 2026. This page is general guidance, not legal advice.
 
 ### From £225 + VAT
 
-Assessed in person by Raj Chall BSc, IFE-registered. Report within 48 hours of the visit.
+Assessed in person by Raj Chall BSc, IFSM-registered. Report within 48 hours of the visit.
  Get a quote
  or call 0141 255 1360
 
@@ -2361,7 +2361,7 @@ URL: https://fireriskscotland.com/fire-risk-assessment-edinburgh/
 
 Short-term lets, HMOs, guest houses, offices and shops across Edinburgh, including the listed buildings of the Old Town and New Town. Assessed in person and written to Scottish fire law.
 
-By Raj Chall BSc, IFE-registered fire risk assessor. Updated 12 November 2026. 
+By Raj Chall BSc, IFSM-registered fire risk assessor. Updated 12 November 2026. 
 
 In short: we carry out fire risk assessments across the City of Edinburgh for short-term let hosts, HMO landlords, guest houses, hotels, offices and shops. Prices start from £225 + VAT, and your report is issued within 48 hours of the visit.
 
@@ -2418,11 +2418,11 @@ From £225 + VAT for smaller premises such as a holiday let, HMO flat or small o
 Can you assess a listed building without recommending changes that harm it?
 Yes. Scottish Government guidance allows alternatives to conventional measures in listed buildings. We look for proportionate solutions, such as improved detection or management measures, and flag anything that may need listed building consent.
 
-Written and reviewed by Raj Chall BSc, lead fire risk assessor at Fire Risk Scotland, listed on the Institution of Fire Engineers fire risk assessor register. Last reviewed 12 November 2026. This page is general guidance, not legal advice.
+Written and reviewed by Raj Chall BSc, lead fire risk assessor at Fire Risk Scotland, registered with the Institute of Fire Safety Managers (IFSM). Last reviewed 12 November 2026. This page is general guidance, not legal advice.
 
 ### From £225 + VAT
 
-Assessed in person by Raj Chall BSc, IFE-registered. Report within 48 hours of the visit.
+Assessed in person by Raj Chall BSc, IFSM-registered. Report within 48 hours of the visit.
  Get a quote
  or call 0141 255 1360
 
@@ -2442,7 +2442,7 @@ Tell us the address and type of premises. Prices start from £225 + VAT, and you
 
 ---
 
-# About Fire Risk Scotland & Lead Assessor Raj Chall BSc | IFE-Registered
+# About Fire Risk Scotland & Lead Assessor Raj Chall BSc | IFSM-Registered
 URL: https://fireriskscotland.com/about/
 
 - Home
@@ -2454,10 +2454,10 @@ A specialist fire risk assessment company, set up to do one thing well: fire ris
 
 ### Raj Chall BSc, lead fire risk assessor
 
-Raj has worked in the fire safety industry for 15 years. He holds a BSc and is listed on the Institution of Fire Engineers (IFE) fire risk assessor register, one of the professional registers the Scottish Fire and Rescue Service lists for duty holders choosing an assessor.
+Raj has worked in the fire safety industry for 15 years. He holds a BSc and is registered with the Institute of Fire Safety Managers (IFSM), a professional body that maintains a register of fire risk assessors.
  
 - BSc
-- IFE fire risk assessor register
+- IFSM registered
 - 15 years in fire safety
 
 Raj carries out every Fire Risk Scotland assessment in person and writes every report himself. The person who walks your building, opens the plant room and talks to your staff is the person who decides the risk rating and writes the action plan. If you have a question about the report, you speak to him.
@@ -2519,13 +2519,13 @@ Phone | 0141 255 1360 |
 
 Email | info@fireriskscotland.com | 
 
-Lead assessor | Raj Chall BSc, Institution of Fire Engineers fire risk assessor register | 
+Lead assessor | Raj Chall BSc, registered with the Institute of Fire Safety Managers (IFSM) | 
 
 Area covered | All of Scotland, including the Highlands and islands | 
 
 ### From £225 + VAT
 
-Assessed in person by Raj Chall BSc, IFE-registered. Report within 48 hours of the visit.
+Assessed in person by Raj Chall BSc, IFSM-registered. Report within 48 hours of the visit.
  Get a quote
  or call 0141 255 1360
 
@@ -2629,6 +2629,6 @@ Within 48 hours of the visit, with urgent issues raised on the day.
 
 ### From £225 + VAT
 
-Assessed in person by Raj Chall BSc, IFE-registered. Report within 48 hours of the visit.
+Assessed in person by Raj Chall BSc, IFSM-registered. Report within 48 hours of the visit.
  Get a quote
  or call 0141 255 1360

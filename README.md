@@ -13,7 +13,7 @@ The `fireriskscotland/` folder is the complete site. It has no build step, so yo
 1. **Quote form:** `/contact/` submits to the Vercel function at `/api/quote/`. Configure the Resend and Cloudflare Turnstile variables below before deploying. Other static hosts need an equivalent server endpoint; there is no unprotected email fallback.
 2. **Mailbox:** set up info@fireriskscotland.com, or find and replace it across the site.
 3. **Raj's photo:** `assets/img/raj-chall.jpg` and `.webp` are 186px, cropped from the photo supplied. A professional headshot at 600px or more would look sharper. Keep the same file names.
-4. **IFE register number:** add it to the About page if you want it shown.
+4. **IFSM registration number:** add it to the About page if you want it shown.
 5. **Privacy notice:** check `/privacy/`, including the 12-month retention line, security providers, and the Google Ads measurement section (`assets/js/consent.js`). Update it if you add other analytics.
 6. **Prices:** the only published figure is "from £225 + VAT" for smaller premises, taken from the SES site. Adding "from" prices for medium and large premises on `/fire-risk-assessment-cost/` would help AI answers quote you.
 
