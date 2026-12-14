@@ -416,6 +416,27 @@ picture { display: block; flex-shrink: 0; }
 .hero.blueprint .assessor-chip p { color: #c4cfd7; }
 .hero.blueprint .assessor-chip strong { color: #fff; }
 
+/* hero price strip and certification logos */
+.hero-prices { display: grid; grid-template-columns: repeat(4, minmax(0, auto)); justify-content: start; gap: 0; margin: 1.8rem 0 0; border-top: 1px solid rgba(255,255,255,.14); border-bottom: 1px solid rgba(255,255,255,.14); }
+.hero-prices div { padding: .85rem 1.4rem .9rem 0; margin-right: 1.4rem; border-right: 1px solid rgba(255,255,255,.1); }
+.hero-prices div:last-child { border-right: 0; margin-right: 0; }
+.hero-prices dt { font-size: .8rem; color: #9fb0bc; }
+.hero-prices dd { margin: 0; font-family: var(--serif); font-weight: 600; font-size: 1.7rem; line-height: 1.1; color: #fff; white-space: nowrap; }
+.hero-prices dd small { font-family: var(--sans); font-size: .75rem; font-weight: 400; color: #9fb0bc; }
+.hero .vat-note { margin: .7rem 0 0; font-size: .85rem; color: #9fb0bc; }
+.assessor-chip--certs { align-items: flex-start; }
+.cert-logos { display: flex; flex-wrap: wrap; gap: .6rem; margin: .85rem 0 0; padding: 0; list-style: none; }
+.cert-logos li { display: flex; align-items: center; margin: 0; padding: .35rem .6rem; border-radius: 8px; background: #fff; box-shadow: 0 10px 24px -14px rgba(0,0,0,.6); }
+.assessor-chip .cert-logos img { width: auto; height: 56px; max-width: none; border-radius: 0; object-fit: contain; }
+@media (max-width: 720px) {
+  .hero-prices { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hero-prices div:nth-child(2) { border-right: 0; margin-right: 0; }
+  .hero-prices div:nth-child(n+3) { border-top: 1px solid rgba(255,255,255,.1); }
+  .hero-prices div:nth-child(odd) { padding-right: 1rem; margin-right: 1rem; }
+  .cert-logos li { padding: .3rem .45rem; }
+  .assessor-chip .cert-logos img { height: 42px; }
+}
+
 /* headline reveal on load */
 .js .hero h1 .ln { display: block; overflow: hidden; }
 .js .hero h1 .ln > span { display: inline-block; transform: translateY(105%); animation: rise .9s cubic-bezier(.2,.7,.1,1) forwards; }
